@@ -15,8 +15,6 @@ rem %SCOOP%\shims
 REM Add the following into User variables
 rem SCOOP=%USERHOME%/Scoop
 rem SCOOP_GLOBAL=%USERHOME%/Scoop-Global
-rem EDITOR=nvim|subl
-rem BROWSER=qutebrowser|brave
 rem GOPATH=%USERHOME%/.local/go
 rem PIPX_HOME=%USERHOME%/.pipx
 rem PIPX_BIN_DIR=%USERHOME%/.local/bin/pipx
@@ -28,32 +26,13 @@ rem %CARGO_HOME%/bin
 rem %GOPATH%/bin
 rem %PIPX_BIN_DIR%
 
-REM Updates the current symlink, rebuilds the shims
-rem scoop reset bat
-rem scoop reset bun
-rem scoop reset clink
-rem scoop reset espeak-ng
-rem scoop reset ffmpeg-shared
-rem scoop reset g
-rem scoop reset git
-rem scoop reset imagemagick
-rem scoop reset llvm
-rem scoop reset nvm
-rem scoop reset rustup
-rem scoop reset temurin21-jre
-rem scoop reset tesseract
-rem scoop reset tlrc
-rem scoop reset uv
-rem scoop reset winsshterm
-rem scoop reset yarn
-rem scoop reset sioyek
-rem scoop reset perl
-rem scoop reset miniforge3
-rem scoop reset miktex
-rem scoop reset gsudo
-rem scoop reset gnupg
-rem scoop reset ghostscript
-rem scoop reset mpv
+REM Then reset pkgs to rebuilds the shims
+REM See %USERHOME%/Share/scripts/win/pkgs-reset.cmd
+
+set "EDITOR=nvim"
+set "VISUAL=nvim"
+set "GIT_EDITOR=nvim"
+set "BROWSER=qutebrowser"
 
 REM Sys
 set "TEMP=%USERHOME%\.temp"
