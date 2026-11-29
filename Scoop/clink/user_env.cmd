@@ -101,5 +101,4 @@ set CLINK_PATH=^
 set PATH=^
 %    =%%USERHOME%\Share\scripts\win\patch;^
 %    =%%USERHOME%\Share\scripts\win;^
-%    =%%USERHOME%\Local\Lib\keypirinha-sdk\cmd;^
 %    =%%PATH%
