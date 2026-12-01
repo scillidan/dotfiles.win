@@ -91,12 +91,6 @@ REM scripts
 set "CDS_TERMINAL=wezterm"
 
 REM https://stackoverflow.com/questions/40909459/set-path-with-multiple-lines
-set CLINK_PATH=^
-%    =%%SCOOP%\apps\clink-gizmos\20261109;^
-%    =%%SCOOP%\apps\clink-zoxide\20250518;^
-%    =%%USERHOME%\Share\projs\clink-wd;^
-%    =%%CLINK_PATH%
-
 set PATH=^
 %    =%%USERHOME%\Share\scripts\win\patch;^
 %    =%%USERHOME%\Share\scripts\win;^
