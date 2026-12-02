@@ -1,4 +1,5 @@
 autosuggest.strategy = history completion
+# autosuggest.enable = false
 clink.autoupdate = off
 direnv.enable = true
 fzf.default_bindings = true

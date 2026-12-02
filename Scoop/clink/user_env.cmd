@@ -72,6 +72,9 @@ REM set "ANDROID_NDK_HOME=%USERHOME%\Local\Lib\android-ndk"
 REM bat
 set "BAT_STYLE=numbers,changes"
 
+REM carapace
+set "CARAPACE_EXCLUDES=cmd"
+
 REM forgit
 set "FORGIT_CHECKOUT_BRANCH_BRANCH_GIT_OPTS=--sort=-committerdate"
 
