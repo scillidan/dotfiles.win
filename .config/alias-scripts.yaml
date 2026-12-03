@@ -10,5 +10,4 @@ schk: scoop-formatjson-checkver.cmd "$*"
 sdep: scoop-check-depends.cmd "$*"
 sldd: scoop-ldd.cmd $1
 sh2: scoop-home.cmd
-sup2: scoop-update.cmd
-ssc: scoop-shortcut.cmd
+saud: bash scoop-audit.sh
