@@ -32,7 +32,7 @@ REM See %USERHOME%/Share/scripts/win/pkgs-reset.cmd
 set "EDITOR=nvim"
 set "VISUAL=nvim"
 set "GIT_EDITOR=nvim"
-set "BROWSER=qutebrowser"
+rem set "BROWSER=qutebrowser"
 
 REM Sys
 set "TEMP=%USERHOME%\.temp"
